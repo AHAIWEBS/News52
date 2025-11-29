@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <title><data:blog.pageTitle/></title>
+  
+  <!-- Tailwind CSS CDN for styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts for Bengali -->
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+
+  <b:skin><![CDATA[
+    /* Custom CSS */
+    body {
+      font-family: 'Hind Siliguri', 'Kalpurush', 'SolaimanLipi', Arial, sans-serif;
+      background-color: #f8fafc;
+    }
+    
+    /* Smooth hover transitions */
+    .group:hover .group-hover\:scale-105 {
+      transform: scale(1.05);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #888;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #555;
+    }
+  ]]></b:skin>
+</head>
+<body>
+  <b:section class='main' id='main' showaddelement='yes'>
+    <b:widget id='HTML1' locked='false' title='Blogger Header Design' type='HTML'>
+      <b:includable id='main'>
+        <!-- Main Design Component HTML -->
+        <div class="bg-white min-h-screen">
+            <!-- Header -->
+            <div class="bg-red-600 text-white py-2">
+                <div class="container mx-auto px-4 flex justify-between items-center">
+                    <div class="text-2xl font-bold">সমলবার</div>
+                    <div class="text-right text-sm">
+                        <!-- Static Date for Template - You can use JS to make it dynamic -->
+                        <div>২৫ নভেম্বর ২০২৫ | ১৮ অগ্রহায়ণ ১৪৩২</div>
+                        <div>৩ জমাদিউস সানি ১৪৪৭</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="container mx-auto px-4 py-6">
+                <div class="grid grid-cols-12 gap-6">
+                    <!-- Large Post -->
+                    <div class="col-span-12 md:col-span-6">
+                        <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer">
+                            <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=400&h=300&fit=crop" alt="দেশে কিকরই কাজের প্রশ্ন" class="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-105" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 right-0 p-6">
+                                <div class="bg-blue-500 text-white px-3 py-1 rounded text-sm inline-block mb-3">
+                                    রাজনীতি
+                                </div>
+                                <h2 class="text-white text-2xl font-bold leading-tight">
+                                    দেশে কিকরই কাজের প্রশ্ন
+                                </h2>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Medium Post -->
+                    <div class="col-span-12 md:col-span-3">
+                        <div class="relative overflow-hidden rounded-lg shadow-lg group cursor-pointer">
+                            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=300&h=200&fit=crop" alt="ফাইনালে মায়ামি" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" />
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                            <div class="absolute bottom-0 left-0 right-0 p-4">
+                                <div class="bg-blue-500 text-white px-3 py-1 rounded text-sm inline-block mb-2">
+                                    খেলা
+                                </div>
+                                <h3 class="text-white text-lg font-bold leading-tight">
+                                    ফাইনালে মায়ামি
+                                </h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quote Post -->
+                    <div class="col-span-12 md:col-span-3">
+                        <div class="bg-gradient-to-br from-blue-100 to-cyan-100 rounded-lg shadow-lg p-6 h-64 flex flex-col justify-between group cursor-pointer hover:shadow-xl transition-shadow duration-300">
+                            <div class="flex-1">
+                                <div class="text-6xl text-blue-500 mb-2">"</div>
+                                <p class="text-gray-800 text-sm leading-relaxed mb-4">
+                                    আদালত প্রাপ্ত আসামী আসামিদের জন্য এখনইহই, কিন্তু বিচারপ্রার্থীদের জন্য দেরী আজালের মতো।
+                                </p>
+                            </div>
+                            <div class="border-t pt-4">
+                                <div class="bg-blue-500 text-white px-3 py-1 rounded text-xs inline-block mb-2">
+                                    আইন
+                                </div>
+                                <p class="text-blue-600 text-sm font-medium italic">
+                                    সেয়ান বিরক্তমান হতাশা, হতাশের উপদেশ
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Section -->
+                <div class="mt-8 bg-gradient-to-r from-purple-100 to-pink-100 rounded-lg p-6 flex items-center justify-between">
+                    <div class="flex items-center space-x-4">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=80&h=80&fit=crop&crop=face" alt="Profile" class="w-16 h-16 rounded-full border-4 border-white shadow-lg" />
+                        <div>
+                            <h4 class="text-gray-800 font-bold text-lg">সম্পাদক</h4>
+                            <p class="text-gray-600 text-sm">প্রধান সম্পাদক ও প্রকাশক</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <div class="bg-pink-500 text-white px-4 py-2 rounded-full text-sm font-medium">
+                            আজকের সংস্করণ
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </b:includable>
+    </b:widget>
+  </b:section>
+</body>
+</html>
